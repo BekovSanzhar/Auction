@@ -1,0 +1,44 @@
+[
+  {
+    "id": "123",
+    "name": "Фростморн",
+    "price": 10000,
+    "honoraryCode": null,
+    "state": "IN_STOCK"
+  },
+  {
+    "id": "234",
+    "name": "Боевой Клинок Аззинота",
+    "price": 10000,
+    "honoraryCode": null,
+    "state": "IN_STOCK"
+  },
+  {
+    "id": "345",
+    "name": "Планета Земля",
+    "price": 1000000,
+    "honoraryCode": null,
+    "state": "IN_STOCK"
+  },
+  {
+    "id": "456",
+    "name": "Ваза",
+    "price": 1000,
+    "honoraryCode": null,
+    "state": "IN_STOCK"
+  },
+  {
+    "id": "567",
+    "name": "Первый доллар",
+    "price": 100,
+    "honoraryCode": null,
+    "state": "IN_STOCK"
+  },
+  {
+    "id": "678",
+    "name": "Карточка покемона",
+    "price": 20000,
+    "honoraryCode": null,
+    "state": "IN_STOCK"
+  }
+]
